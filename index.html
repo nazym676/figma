@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Inter, sans-serif;
+        }
+        
+        body {
+            background: #ffc2e0;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+        
+        .header h2,
+        .header .date {
+            color: #333;
+        }
+        
+        .header {
+            background: #fff;
+            padding: 25px 30px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .date {
+            font-size: 14px;
+            opacity: .6;
+        }
+        
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .search {
+            padding: 10px 14px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            width: 180px;
+        }
+        
+        .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+        
+        .profile-card {
+            background: linear-gradient(to right, #84ffa1, #ff89dc);
+            padding: 30px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .user {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        
+        .user-img {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+        }
+        
+        .edit-btn {
+            background: #3d2fff;
+            color: white;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        
+        .form-box {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+        }
+        
+        .row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .input-group {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        label {
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+        
+        input,
+         ::placeholder {
+            color: #fdb1d7;
+        }
+        
+        input,
+        select {
+            color: #fdb1d7;
+            padding: 12px;
+            border: 1px solid #ffc2e0;
+            border-radius: 8px;
+        }
+        
+        .email-title {
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        
+        .email-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #f6f9ff;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .mail-icon {
+            width: 30px;
+        }
+        
+        .email-main {
+            font-weight: 500;
+        }
+        
+        .email-time {
+            font-size: 13px;
+            opacity: .6;
+        }
+        
+        .add-email {
+            border: 1px dashed #ffc2e0;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+    <div class="container">
+        <header class="header">
+            <h2>Welcome!</h2>
+            <p class="date">Wed, 03 December 2025</p>
+            <div class="header-right">
+                <input type="text" placeholder="Search" class="search">
+                <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBtYo-HT6RBggHopkjWZeSGcPuiwKArKhHig&s" class="avatar"></a>
+            </div>
+        </header>
+        <div class="profile-card">
+            <div class="user">
+                <img src="https://avatarko.ru/img/kartinka/2/priroda_derevya.jpg" class="user-img">
+                <div>
+                    <h3>Kuat Nazym</h3>
+                    <p class="email">nazymkuat@gmail.com</p>
+                </div>
+            </div>
+            <button class="edit-btn">Edit</button>
+        </div>
+        <div class="form-box">
+            <div class="row">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input placeholder="Enter your full name">
+                </div>
+                <div class="input-group">
+                    <label>Nick Name</label>
+                    <input placeholder="Enter your nick name">
+                </div>
+            </div>
+            <div class="row">
+                <div class="input-group">
+                    <label>Gender</label>
+                    <select>
+                    <option>Select gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+                </div>
+                <div class="input-group">
+                    <label>Country</label>
+                    <select>
+                    <option>Select country</option>
+                    <option>USA</option>
+                    <option>Russia</option>
+                    <option>Turkey</option>
+                    <option>Kazakhstan</option>
+                    <option>Spain</option>
+                    <option>Italy</option>
+                </select>
+                </div>
+            </div>
+            <div class="row">
+                <div class="input-group">
+                    <label>Language</label>
+                    <select>
+                    <option>Select language</option>
+                    <option value="it">Italian</option>
+                    <option value="en">English</option>
+                    <option value="ru">Russian</option>
+                    <option value="kz">Kazakh</option>
+                    <option value="es">Spanish</option>
+                    <option value="fr">French</option>
+                </select>
+                </div>
+                <div class="input-group">
+                    <label>Time Zone</label>
+                    <select>
+                    <option>Select timezone</option>
+                    <option>UTC+5</option>
+                    <option>UTC+0</option>
+                    <option>UTC-8</option>
+                </select>
+                </div>
+            </div>
+            <div class="email-section">
+                <p class="email-title">My email Address</p>
+                <div class="email-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" class="mail-icon">
+                    <div>
+                        <p class="email-main">nazymkuat@gmail.com</p>
+                        <p class="email-time">1 month ago</p>
+                    </div>
+                </div>
+                <button class="add-email">+ Add Email Address</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        const addEmailBtn = document.querySelector('.add-email');
+        const emailSection = document.querySelector('.email-section');
+        addEmailBtn.addEventListener('click', () => {
+            const email = prompt("Enter new email address:");
+            if (email && email.trim() !== "") {
+                const emailItem = document.createElement('div');
+                emailItem.className = 'email-item';
+                emailItem.style.opacity = 0;
+                emailItem.innerHTML = `
+            <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" class="mail-icon">
+            <div>
+                <p class="email-main">${email}</p>
+                <p class="email-time">Just now</p>
+            </div>
+        `;
+                emailSection.insertBefore(emailItem, addEmailBtn);
+            }
+        });
+        const editBtn = document.querySelector('.edit-btn');
+        const inputs = document.querySelectorAll('.form-box input, .form-box select');
+        let isEditing = false;
+        editBtn.addEventListener('click', () => {
+            isEditing = !isEditing;
+            inputs.forEach(input => {
+                input.disabled = !isEditing;
+                if (isEditing) {
+                    input.style.borderColor = '#2f7dff';
+                } else {
+                    input.style.borderColor = '#ddd';
+                }
+            });
+            editBtn.textContent = isEditing ? 'Save' : 'Edit';
+        });
+    </script>
+</body>
+
+</html>
